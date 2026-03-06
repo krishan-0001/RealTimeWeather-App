@@ -23,7 +23,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             RealTimeWeatherTheme {
                 Surface(modifier = Modifier.fillMaxSize()) {
-                    WeatherPage()
+                    WeatherPage(weatherViewModel)
                 }
             }
         }

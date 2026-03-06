@@ -30,7 +30,7 @@ data class Current(
     val vis_miles: Double,
     val wind_degree: String,
     val wind_dir: String,
-    val wind_kph: Double,
+    val wind_kph: String,
     val wind_mph: Double,
     val windchill_c: Double,
     val windchill_f: Double
